@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T02:27:07.587486+00:00",
+  "updatedAt": "2026-12-01T21:24:32.494912+00:00",
   "language": "Nepali headlines only",
   "scope": "NEPSE and listed-company news",
   "items": [
@@ -27,11 +27,11 @@
       "imageUrl": ""
     },
     {
-      "title": "नेप्से परिसूचक दोहोरो अङ्कले बढ्यो - Hamro Patro",
-      "summary": "नेप्से परिसूचक दोहोरो अङ्कले बढ्यो Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONlM3Vm9UQ0pOSkwzalJHY3V2UENsVXNUSXJPVGJNZ0ZDczhEZnNDRVRacHZGRDd0MWxEOF9LSlI5M3ZMZFBOYko4WmxfRlNKWjFRTmVqWFJGcWJILXJiRldHRFpyUURrNWtKck5oaHVTWjBXRVJqUWllOVYycWExWk1OT2pIM3JUZmJ2YW5vbm5oeGhYYmxHTFNqVlJzemdFSXc?oc=5",
+      "title": "प्रि ओपन सेसनमा ४.९३ अंकले बढ्यो नेप्से - Hamro Patro",
+      "summary": "प्रि ओपन सेसनमा ४.९३ अंकले बढ्यो नेप्से Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbEpiY0VSLXM2VWd3MlZpVWVBOEREVnU1WDNuT3pKVU5JWURNaUxqbnlHa3o4QzdhUmJmdUo4MHZvSE9XeHBZNUFzQ2RQbTdQNEdhY3BVS2t0UnBibkF0SHJZNVZSSVZSaDdfOUktc2JOZDV1YVBRT0FRRUFwWFQyZ0c5S3dHNmYtcDliQm9ZTjBGVVZsX2R1d3ZyRXc0ZEtaX1ZKdU1acw?oc=5",
       "source": "Hamro Patro",
-      "published": "Tue, 24 Nov 2026 11:10:16 GMT",
+      "published": "Tue, 01 Dec 2026 05:11:00 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
@@ -148,11 +148,11 @@
       "imageUrl": ""
     },
     {
-      "title": "नेप्से परिसूचक झिनो अङ्कले बढ्यो - Hamro Patro",
-      "summary": "नेप्से परिसूचक झिनो अङ्कले बढ्यो Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ3pzR3NCTm81ZGg2a3IwLVNHd2lXczU2RlF5V090bmhhVUtlZy12eU9iVUo2cHBGY3pvdnNURS1kU1ZseXIxWUlIa2liNDEzTHdhc1l4dUlTN3lxaEhpVkhPR09DTFZuRFlDNWxCY1B2QjIwVEl5bU45Ul8zWGlVbnE1MWdJZ0xxakdtMEtrWHZnbksyQUhhbXlzQ3lxVTJZ?oc=5",
+      "title": "दोहोरो अंकले घट्यो नेप्से, कारोबार करिब चार अर्ब - Hamro Patro",
+      "summary": "दोहोरो अंकले घट्यो नेप्से, कारोबार करिब चार अर्ब Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkRtZ1E5a1h1R0NSYXhSUjhoWjR5M055elRiX29LMTFkb0hnelQ4QjNpUUgydUJXa01wQTRNNWNwQXNCR1hpcjNzWXBRMDAzeEZQUm1pMVRJajdEZmt5b1V0NXo0cUczMW9mMnBqNy1FSVJCTFg1aGhCNGF4NU1lQ2R5MGJQa3RyUmplTmdyRF9XVmh4cEl3TGg0dENiOC0zVUVkZEtRazhZbjNrS2RQQg?oc=5",
       "source": "Hamro Patro",
-      "published": "Mon, 23 Nov 2026 10:45:05 GMT",
+      "published": "Mon, 30 Nov 2026 09:47:00 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
@@ -221,6 +221,17 @@
       "published": "Fri, 27 Nov 2026 10:40:20 GMT",
       "category": "company",
       "categoryLabel": "कम्पनी समाचार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
+      "title": "आठ अंकले घट्यो नेप्से, कारोबार पाँच अर्बनजिक - Hamro Patro",
+      "summary": "आठ अंकले घट्यो नेप्से, कारोबार पाँच अर्बनजिक Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRVltMmdBQUxROF9wTUMyT1k2Wno4V0hIRzEwTm1rMlFKZjVpR25Ed2lvZUFTZ0pLYUdKZ3JxN0ZTX2JGLUJsTDNreWRxLWhic2hmdVBkMzlCbC1HXzYzX1RTeUZGYXpDdndIYmVadzBWVGpYV0N4VE81eGZtT0lNeFRVVHJLcTVLaHg3dE93NnNjZVB3TU9MckMxSklQUndoalExRnVoTDJ4QjhabEE?oc=5",
+      "source": "Hamro Patro",
+      "published": "Fri, 27 Nov 2026 10:16:48 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
       "symbols": [],
       "imageUrl": ""
     },
