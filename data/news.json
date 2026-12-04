@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T10:19:19.886535+00:00",
+  "updatedAt": "2026-12-04T19:46:35.319040+00:00",
   "language": "Nepali headlines only",
   "scope": "NEPSE and listed-company news",
   "items": [
@@ -49,11 +49,33 @@
       "imageUrl": ""
     },
     {
+      "title": "नेप्सेमा दुई कम्पनीको शेयर मूल्य समायोजन - Hamro Patro",
+      "summary": "नेप्सेमा दुई कम्पनीको शेयर मूल्य समायोजन Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeG1YamxhRF9NZE1qcFZZQ1VjTXhRSWJOWUtySi13am9fR0g1VHJpM0Z1QzRrQkswQ3JtemtZMlBVd1B0LTRaOWdzWnBWZlkwSTJzNktaVUFmNzZaNUFKWGZZMm1FZVlmdXplbVVCWmY2czRFRy13VmlLRXBaaEZWYXA3d0V1ZmI2eEgxVlZ2dFgtTnpELWRLNW1fc1pWUU9hUDJadV9nT3k?oc=5",
+      "source": "Hamro Patro",
+      "published": "Wed, 02 Dec 2026 05:40:00 GMT",
+      "category": "company",
+      "categoryLabel": "कम्पनी समाचार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
       "title": "प्रि ओपन सेसनमा बढ्यो नेप्से - Hamro Patro",
       "summary": "प्रि ओपन सेसनमा बढ्यो नेप्से Hamro Patro",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnFrQXMtQWhTZUltX1VhSThIbm55YVB4OUFhNHFBN2Fjd3I3R1ctLXl4VE1Xdm1LbDB6MWpaeWl5bGNVbmJ2NENrRkdRZDdOd3A1YWNxNkE0Vm9JYzMxWGx6SUJCckxVOU9ENFVXUzRyZU9oTkhwdlFsLTU1OE5UTGdneldUZE00R1c0TVdIOExMT21wbDZr?oc=5",
       "source": "Hamro Patro",
       "published": "Wed, 02 Dec 2026 05:09:00 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
+      "title": "मंगलबार नेप्से परिसूचक ११ अंकले बढ्यो - Hamro Patro",
+      "summary": "मंगलबार नेप्से परिसूचक ११ अंकले बढ्यो Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUElZSk45YzlwWTlxTXZsS0pSZEd2WHFSTHRDREl0SnJ2YktFeFZqUDY2TUZZRzhKamp2aFEwNDM1UnNhM0lONjNSM1pVNE01WVVuODNyY2xjU2ktNmpFSlJHQlNoLXNJZm5Wa3dvQWxVdUdUd1FSd3A2NmZqbmV6SXFOdkFZOFFXU1RBMFgtUFQwTEUwZVlaYnhJY2pMVXZqaU5JSW1rMHV2QQ?oc=5",
+      "source": "Hamro Patro",
+      "published": "Tue, 01 Dec 2026 10:33:18 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
@@ -76,17 +98,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMGpuZHcxbDg0cHozbExXUlk4SW1KanM4dUhZd1l1R0dFUWdVSVhYSFlFek9yY0J4b2txOE1SeDFncDBGcTJFWU5JSlRYNXN5cjI3WjR2ajRpTDJDek1QcGROcC1vOHBTWGRTbFdaN3hkUTR3cFNzd3ZoYjhUM1JLLUs3dFpaR1JhN3NKaHVmdUNiWV9oandGMkk1YUtKYXlkOTViSnVKZw?oc=5",
       "source": "Hamro Patro",
       "published": "Tue, 01 Dec 2026 10:06:47 GMT",
-      "category": "market",
-      "categoryLabel": "नेप्से / बजार",
-      "symbols": [],
-      "imageUrl": ""
-    },
-    {
-      "title": "लगातार तीन दिनको गिरावटपछि नेप्सेमा सुधार, कारोबार रकम पनि बढ्यो - Hamro Patro",
-      "summary": "लगातार तीन दिनको गिरावटपछि नेप्सेमा सुधार, कारोबार रकम पनि बढ्यो Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR19aalJaUXdpbUx4OWpxUzFJOHh6cFdVaURQTjJ0T2UzZUFVZ2tJNWluYmtxS01Eckk0VzF6cDJXNG5DdWd6b1RDampKcjRpS2F5WU9UWWpPSkhyVzNvbFZ5V3RNbWsxUWVjbXBqQWhhVEZfQjhaek9GRVROVG1QZl9EZjdjeVZ2U0kzOE93Qk5nRU0xNi1VXzZ5RDBGQmJiOS00NlZxMkxtb0Z5SVNja3I0TkpqOHVEY050MEdvTFBpTlViRkVocEgyWFktekVRUGc?oc=5",
-      "source": "Hamro Patro",
-      "published": "Tue, 01 Dec 2026 09:47:12 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
@@ -181,11 +192,55 @@
       "imageUrl": ""
     },
     {
+      "title": "अर्थसंक्षेप : घरजग्गा कारोबार बढ्यो, मनाङमा बढे पर्यटक, कान्छारामको ठेक्का रद्द र नेप्से घट्यो - Hamro Patro",
+      "summary": "अर्थसंक्षेप : घरजग्गा कारोबार बढ्यो, मनाङमा बढे पर्यटक, कान्छारामको ठेक्का रद्द र नेप्से घट्यो Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTFvRU9iMWlkS3pKd0cyWjJHcmlWYTVjSzRKVUNsQzdxMWFiZXVOLVhGLXNLY0V0VmVrQzV1WGtYYTVTSWQxNkZkUndQbi1uWmFZdVVOeGx1MFQ0NmE3c2RUNGd2bzBxeEgyeGQ4by1QOGtMUXY4MXdsb3BFc0RuRmE3YnlRdGFpQm13bmMwNUs3VG55R3pmeTZMb3NCQUxXUEFodndlVHl5cnNEMWN5T2kzYTZBRHBMUXQ5Qy1hc0RrNWpqYy1kcC1GaGJyUlB2WjRBZEN2OA?oc=5",
+      "source": "Hamro Patro",
+      "published": "Thu, 03 Dec 2026 13:15:06 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
       "title": "नेप्से परिसूचक ६.७० अङ्कले घट्यो, साढे ४ अर्ब नजिकको कारोबार - Hamro Patro",
       "summary": "नेप्से परिसूचक ६.७० अङ्कले घट्यो, साढे ४ अर्ब नजिकको कारोबार Hamro Patro",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZUJnTzlkVFRta0hmTV8xOHg2TlJURzBwdnFvRkpPYUV6WDZuQkViRHo2UTI5MkJCTXBndjlORW1SZWY5ZFgxeFVDYlUtaDVydUp6NUo4SWh4VWFvZ1czQW9wNzFmZVZ6Q1hYVUNBa3VnZ0ZHRXlsVVMxR1J6a25xSFhWZmowUnB1cHJ6YWh5S21HTktBVnR0dWF2bHRHTWQ1V3Y2cFhEMEM2MnJQMlZzWFRVQ2JxYWRuQ3Fv?oc=5",
       "source": "Hamro Patro",
       "published": "Thu, 03 Dec 2026 09:51:27 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
+      "title": "६ अंकले घट्यो नेप्से, चार अर्बको कारोबार - Hamro Patro",
+      "summary": "६ अंकले घट्यो नेप्से, चार अर्बको कारोबार Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmVVUVJ6bXpWa2pjOGwyN2FibzBzMV8yenc2NG9ENjUzdEZOaTBKaHIwR0s1S1ZHU0oySnkySWJkOHJIVXVyOHkyYUZHeWh2Z2pTdXUzTVZVSFZONkRZU3VVNm9kOXREaGdYNmNqemtpalp0dzBmN1Fwb285YkpBZWMxTjdnY0JLTkI4Q3NHRC1qcy1keDRVYzEyek5iejVVZ2wwRUt3?oc=5",
+      "source": "Hamro Patro",
+      "published": "Thu, 03 Dec 2026 09:45:59 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
+      "title": "६.७० अंकले घट्यो नेप्से, कारोबार रकम पनि घट्यो - Hamro Patro",
+      "summary": "६.७० अंकले घट्यो नेप्से, कारोबार रकम पनि घट्यो Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUlpFX1ZWOEdLRzVTVkNOTzFNN3FXOWRSNVpfTC1lX0R2RWlzZmctc2dDZnNlUXFsMGFMR2YtdWgxTFBRaUQ3c1NMQldJU0t5MmlmVlo1bldqY0ZvYTJpMlYtMjBKUmUwTmVRUUxvaVJYMllWRkFzY2lFM0tBdVlSS2l2ajJGU3hmVHVjbFJUTTlCQUtSNlBhMF8zdThoTG9rS3JlbFlKM090X2g0aWU4M0hB?oc=5",
+      "source": "Hamro Patro",
+      "published": "Thu, 03 Dec 2026 09:43:23 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
+      "title": "बिहीबार नेप्से परिसूचक ६ अंकले घट्यो, कतिको भयो कारोबार ? - Hamro Patro",
+      "summary": "बिहीबार नेप्से परिसूचक ६ अंकले घट्यो, कतिको भयो कारोबार ? Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWROVXAwTTFFdEw3TnhxZ2dneU5ZV2tyNXFLZV8tUjhENUt0LXh1Z25JVWtqN3Z3ZUxoOWV5d1pIazIzZDNZUEpZQkhVM1dhQ1k4dWdrOFFya3ZTQUxJbXl4eUdqa2tqZEs4ZjYwRU1DS2RWTWtydGVmVkRCWmEtdWpqRTdVM28wMjZ6U19rZThfNWc2M3VqWThSeHJvM01jeTBMaUNjN2QtQVlxaEkzT2xhTEZRRjJzbGw5azA1T3c?oc=5",
+      "source": "Hamro Patro",
+      "published": "Thu, 03 Dec 2026 09:20:46 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
@@ -199,17 +254,6 @@
       "published": "Thu, 03 Dec 2026 05:20:00 GMT",
       "category": "company",
       "categoryLabel": "कम्पनी समाचार",
-      "symbols": [],
-      "imageUrl": ""
-    },
-    {
-      "title": "प्रि ओपन सेसनमा सामान्य अंकले बढ्यो नेप्से - Hamro Patro",
-      "summary": "प्रि ओपन सेसनमा सामान्य अंकले बढ्यो नेप्से Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ19NTUtIdVZRVUxjakxacEFTcnZTby1oYlotSVdKZWR5eUg5ZnI5YWJxZy1KZjhTRFVtWXlUMVVsWXl0a3NVd29zTExxVkJLOFhZb3FNR0M5U1phUkZTanY1aEhRY3lQdC1DMHgxYkZQTzZLcUU3QnNVYUtjQU1rQlJmOHJTRWtHSmw1Ykh3RzQ2WEpVanVXZVJZY1FGcHd3T1Y2UFpraGNSdw?oc=5",
-      "source": "Hamro Patro",
-      "published": "Thu, 03 Dec 2026 05:09:00 GMT",
-      "category": "market",
-      "categoryLabel": "नेप्से / बजार",
       "symbols": [],
       "imageUrl": ""
     },
@@ -258,11 +302,11 @@
       "imageUrl": ""
     },
     {
-      "title": "प्रि ओपन सेसनमा २.७० अंकले बढ्यो नेप्से - Hamro Patro",
-      "summary": "प्रि ओपन सेसनमा २.७० अंकले बढ्यो नेप्से Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeEpiRGQ3YTVKRUpkcm91Uzk0aDFtX2NpX0NnNzdfUHlYTU02cVE0NnV5d1VJdVJ4emhmd3dEQUFVdUszaG5VT1BIZUpweDA0Nmtqc3lTWGpXNXMwRHdCaWZGQXVvcXUyTEdaSTNSR0ZBN0UwRmc3OHgzcDZBNHRFbE5sZlJ4MFFRVll6dmM5dmRZejgzQTZjU09rOUs0dEhndXFnS05iMA?oc=5",
+      "title": "प्रि–ओपन सेसनमा नेप्से २.७० अंकले बढ्यो - Hamro Patro",
+      "summary": "प्रि–ओपन सेसनमा नेप्से २.७० अंकले बढ्यो Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVlFSVptTzNISG03ZXBiaXYyX0hkT0tXVE8zcThWSHdXbXN1UkZIZVctdXY1OFpUUzBSdjk1c0sycl9IRnB0NFhFNDRCd2pScFlzeXU2Sy1IWGhoTGJrSHo5WkhwWVZGbDJaR3BtMjBUUC1UVFNlekhNT25McHVWMTIyRktXME5RdjBZR2ozY1RZdVNPNG1NSEhzeWtNTFY5bkhZVzJQRQ?oc=5",
       "source": "Hamro Patro",
-      "published": "Mon, 30 Nov 2026 05:11:00 GMT",
+      "published": "Mon, 30 Nov 2026 05:22:43 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
@@ -296,17 +340,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRVltMmdBQUxROF9wTUMyT1k2Wno4V0hIRzEwTm1rMlFKZjVpR25Ed2lvZUFTZ0pLYUdKZ3JxN0ZTX2JGLUJsTDNreWRxLWhic2hmdVBkMzlCbC1HXzYzX1RTeUZGYXpDdndIYmVadzBWVGpYV0N4VE81eGZtT0lNeFRVVHJLcTVLaHg3dE93NnNjZVB3TU9MckMxSklQUndoalExRnVoTDJ4QjhabEE?oc=5",
       "source": "Hamro Patro",
       "published": "Fri, 27 Nov 2026 10:16:48 GMT",
-      "category": "market",
-      "categoryLabel": "नेप्से / बजार",
-      "symbols": [],
-      "imageUrl": ""
-    },
-    {
-      "title": "नेप्से ८.५७ अंकले घट्यो, ४ अर्ब ८२ करोडको कारोबार - Hamro Patro",
-      "summary": "नेप्से ८.५७ अंकले घट्यो, ४ अर्ब ८२ करोडको कारोबार Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVZyZjJWRnpLSnBwQVZHVUY1RlNOeHU0NWs0WmJsUWFhTEM1LVFLM19RaGNkRGxLTm9YbjByMUNLMWwwSU55cVFGQmFjOXQwb0xjZ2NHS3JNNjEtdF9WNzZ4cEh6a0lRYV9kMjA2VU8tZk1FUGZGUTJnRXhrU0ltaV9paldhRTc5Tm9sY1MtUXY3WVZOYVBtendXS0JRaktBNlhkeC16bmgtMWpFdzNINEZ3?oc=5",
-      "source": "Hamro Patro",
-      "published": "Fri, 27 Nov 2026 09:29:27 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
