@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T02:30:21.272912+00:00",
+  "updatedAt": "2026-12-05T12:10:23.114612+00:00",
   "language": "Nepali headlines only",
   "scope": "NEPSE and listed-company news",
   "items": [
@@ -247,6 +247,17 @@
       "imageUrl": ""
     },
     {
+      "title": "बिहीबार नेप्से परिसूचक ६ अंकले घट्यो, कतिको भयो कारोबार ? - Hamro Patro",
+      "summary": "बिहीबार नेप्से परिसूचक ६ अंकले घट्यो, कतिको भयो कारोबार ? Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWROVXAwTTFFdEw3TnhxZ2dneU5ZV2tyNXFLZV8tUjhENUt0LXh1Z25JVWtqN3Z3ZUxoOWV5d1pIazIzZDNZUEpZQkhVM1dhQ1k4dWdrOFFya3ZTQUxJbXl4eUdqa2tqZEs4ZjYwRU1DS2RWTWtydGVmVkRCWmEtdWpqRTdVM28wMjZ6U19rZThfNWc2M3VqWThSeHJvM01jeTBMaUNjN2QtQVlxaEkzT2xhTEZRRjJzbGw5azA1T3c?oc=5",
+      "source": "Hamro Patro",
+      "published": "Thu, 03 Dec 2026 09:20:46 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
       "title": "नेप्सेमा नेपाल एसबिआई बैंकको शेयर मूल्य समायोजन - Hamro Patro",
       "summary": "नेप्सेमा नेपाल एसबिआई बैंकको शेयर मूल्य समायोजन Hamro Patro",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNV8wVF9odE1tQVptREo4VmVmeEFMVUF2X0JDZERJbDE4MjFHRTVlY1VSbzF0WTNZN3FRQ2RURlZVTlFvcmZ0YVBfNl91RW9jRjJPSlNfSk5WMjAwZUxXSkU4UXpqdFR2TTVndWZERXdVTFJFMWFOX01QWkg4WWZCbjVJSG42Z25SbVFERDc0cXVUS3g5LWlzdGJEOWFVV3pKekVCdU9uNEptQnh2OUhMNmlCZ3k?oc=5",
@@ -254,6 +265,17 @@
       "published": "Thu, 03 Dec 2026 05:20:00 GMT",
       "category": "company",
       "categoryLabel": "कम्पनी समाचार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
+      "title": "प्रि ओपन सेसनमा सामान्य अंकले बढ्यो नेप्से - Hamro Patro",
+      "summary": "प्रि ओपन सेसनमा सामान्य अंकले बढ्यो नेप्से Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ19NTUtIdVZRVUxjakxacEFTcnZTby1oYlotSVdKZWR5eUg5ZnI5YWJxZy1KZjhTRFVtWXlUMVVsWXl0a3NVd29zTExxVkJLOFhZb3FNR0M5U1phUkZTanY1aEhRY3lQdC1DMHgxYkZQTzZLcUU3QnNVYUtjQU1rQlJmOHJTRWtHSmw1Ykh3RzQ2WEpVanVXZVJZY1FGcHd3T1Y2UFpraGNSdw?oc=5",
+      "source": "Hamro Patro",
+      "published": "Thu, 03 Dec 2026 05:09:00 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
       "symbols": [],
       "imageUrl": ""
     },
@@ -280,22 +302,33 @@
       "imageUrl": ""
     },
     {
-      "title": "दोहोरो अंकले घट्यो नेप्से, कारोबार करिब चार अर्ब - Hamro Patro",
-      "summary": "दोहोरो अंकले घट्यो नेप्से, कारोबार करिब चार अर्ब Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkRtZ1E5a1h1R0NSYXhSUjhoWjR5M055elRiX29LMTFkb0hnelQ4QjNpUUgydUJXa01wQTRNNWNwQXNCR1hpcjNzWXBRMDAzeEZQUm1pMVRJajdEZmt5b1V0NXo0cUczMW9mMnBqNy1FSVJCTFg1aGhCNGF4NU1lQ2R5MGJQa3RyUmplTmdyRF9XVmh4cEl3TGg0dENiOC0zVUVkZEtRazhZbjNrS2RQQg?oc=5",
+      "title": "प्रि–ओपन सेसनमा नेप्से २.७० अंकले बढ्यो - Hamro Patro",
+      "summary": "प्रि–ओपन सेसनमा नेप्से २.७० अंकले बढ्यो Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVlFSVptTzNISG03ZXBiaXYyX0hkT0tXVE8zcThWSHdXbXN1UkZIZVctdXY1OFpUUzBSdjk1c0sycl9IRnB0NFhFNDRCd2pScFlzeXU2Sy1IWGhoTGJrSHo5WkhwWVZGbDJaR3BtMjBUUC1UVFNlekhNT25McHVWMTIyRktXME5RdjBZR2ozY1RZdVNPNG1NSEhzeWtNTFY5bkhZVzJQRQ?oc=5",
       "source": "Hamro Patro",
-      "published": "Mon, 30 Nov 2026 09:47:00 GMT",
+      "published": "Mon, 30 Nov 2026 05:22:43 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
       "imageUrl": ""
     },
     {
-      "title": "प्रि–ओपन सेसनमा नेप्से २.७० अंकले बढ्यो - Hamro Patro",
-      "summary": "प्रि–ओपन सेसनमा नेप्से २.७० अंकले बढ्यो Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVlFSVptTzNISG03ZXBiaXYyX0hkT0tXVE8zcThWSHdXbXN1UkZIZVctdXY1OFpUUzBSdjk1c0sycl9IRnB0NFhFNDRCd2pScFlzeXU2Sy1IWGhoTGJrSHo5WkhwWVZGbDJaR3BtMjBUUC1UVFNlekhNT25McHVWMTIyRktXME5RdjBZR2ozY1RZdVNPNG1NSEhzeWtNTFY5bkhZVzJQRQ?oc=5",
+      "title": "बैकिङ समूह टिक्दा नेप्सेमा सामान्य सुधार, ग्लोबल आइएमई र लक्ष्मी सनराइज बैंकको सर्वाधिक करोबार - Hamro Patro",
+      "summary": "बैकिङ समूह टिक्दा नेप्सेमा सामान्य सुधार, ग्लोबल आइएमई र लक्ष्मी सनराइज बैंकको सर्वाधिक करोबार Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFZ1dklEbmlMOVdQQzRtdzVnSGZLUktNVndmWFRUZmZUUnBmSU9EcC1RajZiOHNYZDlxR3M3TTItbVpXNjFNM1hJR3ZHZ1pnS3JWZWFDdWUzWjNkT0lYSVpNWkMydHlSWFFpckVaT0xHZXVndzZXUzllbWZmSkNnenZwSFN6Wk5sQWl3d2h5LXdnYkxBQjlOekZtZ3dYM3IxSjBtTlIySXRMUnB3Ym5GMXVSdlRmeXdVcExOM0FkSlNILWZYWVE?oc=5",
       "source": "Hamro Patro",
-      "published": "Mon, 30 Nov 2026 05:22:43 GMT",
+      "published": "Mon, 23 Nov 2026 10:24:16 GMT",
+      "category": "company",
+      "categoryLabel": "कम्पनी समाचार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
+      "title": "नेप्सेमा अपि पावरको शेयर मूल्य समायोजन - Hamro Patro",
+      "summary": "नेप्सेमा अपि पावरको शेयर मूल्य समायोजन Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORGlJd1J1ZmpBM1hfanljMVpscGNPTWdjaEJ5NXRfMWk0WmJtdVlwMVg2X20wMDRrczktNVRGVmxxT2x1MU9pTXBCRTRVQVBXMHh1ZDF4WXhWa0ZjSXNRQVR1OUkzSE0ybS16cVF2SzBVaHNPS3MtT2lhVTBqS0ZRX3JQMW1sSFhNLXdmWTQwN2JhVzJTYUwyaXV1NmdjZGNKQXl5bmtIWQ?oc=5",
+      "source": "Hamro Patro",
+      "published": "Mon, 23 Nov 2026 10:20:00 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
