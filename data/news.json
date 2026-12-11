@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T22:59:17.546730+00:00",
+  "updatedAt": "2026-12-11T12:06:35.503724+00:00",
   "language": "Nepali headlines only",
   "scope": "NEPSE and listed-company news",
   "items": [
@@ -32,6 +32,17 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNlhNZlNaX0RQNTQ3WFhWcFV5NWpMa29xM3NjVS1LejhuMHJsRlRoaGJYbkdzZmhLeTZTeUdla3NERFpRYW1FMllaNU4wdl9xV3pTM2ZETG1xZ2ZOZk1EdkxTaFdjdzg1Z1pTV1hKLUs3bTBTVmhETkxJV3FLd0xkcVpKUVdPa0hWLVkwdnZ2SEN5UE5iMlVISkc2WWFjRFdTTHVvel9QSUNkRmVOanhZcHpGYWs?oc=5",
       "source": "Hamro Patro",
       "published": "Wed, 02 Dec 2026 12:34:03 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
+      "title": "नेप्सेमा झिनो अंकको सुधार, कारोबार रकममा गिरावट - Hamro Patro",
+      "summary": "नेप्सेमा झिनो अंकको सुधार, कारोबार रकममा गिरावट Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVM2cnQwLV9KMWd2Z3Bva002OUVwSlZtLTFlZWlRaXVZQ0llS2hYbXE5al9feDUyQjAwbWNJTktSWENiQmFWZzdmXzZmal9OQ3RDVlQyQVJGdEdXRVpjblBuck5QQ2x5TVo1MEJ1U2hXSUFERDJmTW45TzJ6V0tDMWFYZUtVTlU2OXJNUHI1eXJVeTVYMEZQeHVlbmtobGJrOEhWbzJ1cXdkX2RGalkzSmt5dzE?oc=5",
+      "source": "Hamro Patro",
+      "published": "Tue, 08 Dec 2026 12:00:25 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
@@ -87,17 +98,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORW92MHI0TV9heW1sSWdKaEd3U3lVZHFZbURqMmJPd2tEdnpILS1mTG8xNUdkTXFrWHdOZlRmTjIySEhudGVjWHVfcWRRR0tzaHBsZWRpcEdDRUd2UlljTWVYZnBKSWt4YVRsU25SQk05ZGZsZ0RnemV0VkFMOWJDOFZQZXlrVzJCbXZwM3I0WnNjQjFJdXB4X1FhcWNMQ3M5MkJibTJpR1ljOWdwOXlyOGxweEo1dld3NEFR?oc=5",
       "source": "Hamro Patro",
       "published": "Thu, 03 Dec 2026 09:46:07 GMT",
-      "category": "market",
-      "categoryLabel": "नेप्से / बजार",
-      "symbols": [],
-      "imageUrl": ""
-    },
-    {
-      "title": "बिहीबार ६.७० अंकले घट्यो नेप्से परिसूचक, बजार २६२४.९४ बिन्दुमा - Hamro Patro",
-      "summary": "बिहीबार ६.७० अंकले घट्यो नेप्से परिसूचक, बजार २६२४.९४ बिन्दुमा Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlhnenotZUxWVnhUbzZ5eFlTQmdrZDczSWJVWTd5TmJUU3dtaVBHLWxobUQ0WlRhaHh0b2Z1bGxQVlRKd0tLQU4zUlUzQWU1ZkdyVUZBeURZN3d4TnE0WU1qUFlmV1ZubHhzY0xtMllkeG5meWpZY29YZkoxUFdyaFdxSkNaLVBZOEYwVWlNWjZmSkc5S0NOU1h2Y3YyUTluem82ck1GNnR3b19GcV9oLUVGM2VsSHRpMXpV?oc=5",
-      "source": "Hamro Patro",
-      "published": "Thu, 03 Dec 2026 09:32:43 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
