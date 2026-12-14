@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T01:59:03.265972+00:00",
+  "updatedAt": "2026-12-14T17:36:55.672590+00:00",
   "language": "Nepali headlines only",
   "scope": "NEPSE and listed-company news",
   "items": [
@@ -21,6 +21,17 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzBqUUJjZElrVGhzNGhhR3BOSEZvRnlVZHZTRTZaNktITzNLX0tpWUQyMkFYMWdQMmEyaTRacGJfVUNPLUtUVHZqc183dHBhaTN1RDI0X3lLNVdycjFZVXU4Mjl0VXhCQmFXazVGMXAwM0NJdjVIMkxST1F3Z01rT2E3LXRXTzQxTGUxY1JBNWtnblNzV0d0d1JWS0R0emNfSnRQMUVTcDRkNHY4T0NEUW02cw?oc=5",
       "source": "Hamro Patro",
       "published": "Tue, 08 Dec 2026 09:52:08 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
+      "title": "शुक्रबार ९.८४ अंकले घट्यो नेप्से परिसूचक, बजार २५९१.५० बिन्दुमा - Hamro Patro",
+      "summary": "शुक्रबार ९.८४ अंकले घट्यो नेप्से परिसूचक, बजार २५९१.५० बिन्दुमा Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1J3dEJRVFZ5M1hlZlp3bkd6d2c5SzFKR1NOWF9MamxfWVYxVTA0cEtIekhVa0g0ZWhRQmNrS0RFemlpeGZ2d0VSTG1JTWlmTnFpblRhd041XzV2TXF1RkZQSVhtVzRyZEdESThrZU9tSk1iRGVQa3ZTamloN2tNZkZPY3Axb3BLdEhEbi1BNk41SGFlbjRaUWsxZ1hCVE9zWDVZemZhYmhrM1h3OW5Kbm5sWm5pZVJrd3NweFZR?oc=5",
+      "source": "Hamro Patro",
+      "published": "Fri, 11 Dec 2026 09:40:51 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
       "symbols": [],
