@@ -1,9 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T03:25:05.412858+00:00",
+  "updatedAt": "2026-12-24T11:39:01.717269+00:00",
   "language": "Nepali headlines only",
   "scope": "NEPSE and listed-company news",
   "items": [
+    {
+      "title": "नेप्से ३.९१ अङ्कले बढ्यो, कारोबार साढे ३ अर्ब नजिक - Hamro Patro",
+      "summary": "नेप्से ३.९१ अङ्कले बढ्यो, कारोबार साढे ३ अर्ब नजिक Hamro Patro",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObjhaTDdQMTdxTlU3SFNQSEtOUU9zdVJjT1hVUVhzSzg4MFNRZERFcnppeHZwLUZUdnF0cnNwdVhxb1lWeVFzM3B1NEdKQnJjOVZrWVdYcFR6RE84eVNrV0dJSW9mbzI1MGJHSWpsSFg5M040NVZBcXFsMnQ1Wk1rQnhtNnNHOUJTSF92eno2bkloYkJNSTh5NzZ0bkJhaTlQWTA4YktESTA4empUMTRlMHhGUQ?oc=5",
+      "source": "Hamro Patro",
+      "published": "Wed, 16 Dec 2026 10:10:05 GMT",
+      "category": "market",
+      "categoryLabel": "नेप्से / बजार",
+      "symbols": [],
+      "imageUrl": ""
+    },
     {
       "title": "नेप्सेमा ७ अंकको वृद्धि - Hamro Patro",
       "summary": "नेप्सेमा ७ अंकको वृद्धि Hamro Patro",
