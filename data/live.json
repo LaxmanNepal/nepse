@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T11:58:44.371107+00:00",
+  "updatedAt": "2026-12-24T12:06:29.296716+00:00",
   "source": "YONEPSE public dataset; not independently exchange-verified",
   "sourceUpdatedAt": "2026-12-23T09:14:59.977475+00:00",
   "upstreamDocumentedCadence": "hourly during market hours",
@@ -13,7 +13,7 @@
   "tradeSignalsEnabled": false,
   "market": {
     "is_open": false,
-    "last_checked": "2026-12-23T10:17:43.108073"
+    "last_checked": "2026-12-24T08:17:20.363760"
   },
   "index": {
     "id": 58,
