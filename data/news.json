@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T19:27:41.677871+00:00",
+  "updatedAt": "2026-12-26T23:44:05.585742+00:00",
   "language": "Nepali headlines only",
   "scope": "NEPSE and listed-company news",
   "items": [
@@ -12,6 +12,17 @@
       "published": "Wed, 16 Dec 2026 10:10:05 GMT",
       "category": "market",
       "categoryLabel": "नेप्से / बजार",
+      "symbols": [],
+      "imageUrl": ""
+    },
+    {
+      "title": "बैंकको तरलता र नेप्सेको चार्टले के भन्छ? ४ दिग्गजको एउटै निष्कर्ष | Share Market Nepal - NEPSE Trading",
+      "summary": "बैंकको तरलता र नेप्सेको चार्टले के भन्छ? ४ दिग्गजको एउटै निष्कर्ष | Share Market Nepal NEPSE Trading",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iUVA2MDhicVdsM3FvZGZqUUx5eG1aOUM4eFZGbjFYUVg0clJfVnBBWS1vU29OZGpfNmtqRkhzXzJfZ2JTd20yWXpsS1JpRHlvby00YlZR?oc=5",
+      "source": "NEPSE Trading",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "category": "company",
+      "categoryLabel": "कम्पनी समाचार",
       "symbols": [],
       "imageUrl": ""
     },
