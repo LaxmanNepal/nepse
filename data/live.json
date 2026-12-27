@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T12:06:29.296716+00:00",
+  "updatedAt": "2026-12-27T11:35:27.418003+00:00",
   "source": "YONEPSE public dataset; not independently exchange-verified",
   "sourceUpdatedAt": "2026-12-23T09:14:59.977475+00:00",
   "upstreamDocumentedCadence": "hourly during market hours",
@@ -13,13 +13,13 @@
   "tradeSignalsEnabled": false,
   "market": {
     "is_open": false,
-    "last_checked": "2026-12-24T08:17:20.363760"
+    "last_checked": "2026-12-25T10:17:21.400204"
   },
   "index": {
     "id": 58,
     "auditId": null,
     "exchangeIndexId": null,
-    "generatedTime": "2026-12-23T15:17:52.1",
+    "generatedTime": null,
     "index": "NEPSE Index",
     "close": 2573.5864,
     "high": 2579.5417,
