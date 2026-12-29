@@ -1,31 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:39:09.736893+00:00",
+  "updatedAt": "2026-12-29T21:17:14.988380+00:00",
   "language": "Nepali headlines only",
   "scope": "NEPSE and listed-company news",
   "items": [
-    {
-      "title": "नेप्से ३.९१ अङ्कले बढ्यो, कारोबार साढे ३ अर्ब नजिक - Hamro Patro",
-      "summary": "नेप्से ३.९१ अङ्कले बढ्यो, कारोबार साढे ३ अर्ब नजिक Hamro Patro",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObjhaTDdQMTdxTlU3SFNQSEtOUU9zdVJjT1hVUVhzSzg4MFNRZERFcnppeHZwLUZUdnF0cnNwdVhxb1lWeVFzM3B1NEdKQnJjOVZrWVdYcFR6RE84eVNrV0dJSW9mbzI1MGJHSWpsSFg5M040NVZBcXFsMnQ1Wk1rQnhtNnNHOUJTSF92eno2bkloYkJNSTh5NzZ0bkJhaTlQWTA4YktESTA4empUMTRlMHhGUQ?oc=5",
-      "source": "Hamro Patro",
-      "published": "Wed, 16 Dec 2026 10:10:05 GMT",
-      "category": "market",
-      "categoryLabel": "नेप्से / बजार",
-      "symbols": [],
-      "imageUrl": ""
-    },
-    {
-      "title": "बैंकको तरलता र नेप्सेको चार्टले के भन्छ? ४ दिग्गजको एउटै निष्कर्ष | Share Market Nepal - NEPSE Trading",
-      "summary": "बैंकको तरलता र नेप्सेको चार्टले के भन्छ? ४ दिग्गजको एउटै निष्कर्ष | Share Market Nepal NEPSE Trading",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iUVA2MDhicVdsM3FvZGZqUUx5eG1aOUM4eFZGbjFYUVg0clJfVnBBWS1vU29OZGpfNmtqRkhzXzJfZ2JTd20yWXpsS1JpRHlvby00YlZR?oc=5",
-      "source": "NEPSE Trading",
-      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "category": "company",
-      "categoryLabel": "कम्पनी समाचार",
-      "symbols": [],
-      "imageUrl": ""
-    },
     {
       "title": "नेप्सेमा ७ अंकको वृद्धि - Hamro Patro",
       "summary": "नेप्सेमा ७ अंकको वृद्धि Hamro Patro",
