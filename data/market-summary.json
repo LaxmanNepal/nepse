@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T13:53:30.995576+00:00",
+  "updatedAt": "2026-12-29T13:17:23.061149+00:00",
   "source": "YONEPSE",
   "summary": [
     {
       "detail": "Total Turnover Rs:",
-      "value": 4983717955.6
+      "value": 4670657723.58
     },
     {
       "detail": "Total Traded Shares",
-      "value": 14118758.0
+      "value": 13370909.0
     },
     {
       "detail": "Total Transactions",
-      "value": 53273.0
+      "value": 45446.0
     },
     {
       "detail": "Total Scrips Traded",
-      "value": 350.0
+      "value": 359.0
     },
     {
       "detail": "Total Market Capitalization Rs:",
-      "value": 4428063826508.7
+      "value": 4394146367545.3
     },
     {
       "detail": "Total Float Market Capitalization Rs:",
-      "value": 1537958047991.8
+      "value": 1525025827545.9
     }
   ]
 }
